@@ -10,7 +10,6 @@ display(genpath('../'));
 
 f = dir('*.IMG');
 warning('off', 'all')
-% astronomers don't need efficient code haha
 for i=1:numel(f)
     info = pds_label_parse_v3(f(i).name);
     int(i)=info.instrument_state_parms.exposureduration;
